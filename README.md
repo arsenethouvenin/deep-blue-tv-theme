@@ -61,7 +61,7 @@ starting with "Local"):
 - `headphones_app` / `headphones_match`: the headphones pill (`AirPods` matches any device whose name contains it).
 - `vpn_app`, `vpn_app_logo`: the VPN button. The logo drawn is NordVPN's; set `vpn_app_logo` to false for another VPN.
 - `app_keys`: one Sony remote button mapped to the VPN app. Remove it if you don't want that.
-- `grid_backdrop`, `glass_style`: the blurred backdrop and the halo; false / `default` give the stock look back.
+- `grid_backdrop`, `glass_style`: the blurred backdrop and the thin focus rim; false / `default` give the stock look back.
 
 Build and install with cleanyourtv's own script, then push the theme:
 

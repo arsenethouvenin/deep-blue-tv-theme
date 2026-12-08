@@ -12,20 +12,33 @@ The point is to use **your own photos**: the theme ships with five public-domain
 
 ## What it changes
 
-- **Glass dock.** The dock tiles are frosted glass with white wordmarks (YouTube, Netflix, Canal+, Prime Video,
-  Disney+). The focused tile turns solid white with a black logo; any other app gets its icon traced in white.
-- **Focus halo.** The focused tile grows to 116% with a soft white glow; every other tile sits at 90% under a
-  light 10% veil, so the focus is obvious from the sofa.
+- **White logos on glass, everywhere.** Every tile, in the dock and in the grid, is frosted glass with the app's
+  logo in white, at the very place its banner draws it. Ten logos are bundled (YouTube, Netflix, Canal+, Prime
+  Video, Disney+, HBO Max, Play Store, Twitch, TED, NordVPN); any other app gets its banner's own logo and text
+  in white, made on the TV.
+- **Colour through the focus frame.** The focus frame works like a mask: the app's colour banner shows only inside
+  it, and as the frame slides from tile to tile it wipes the colour along with it. The focused tile's name turns
+  bold, and stays put.
+- **Calm focus.** Every tile sits at 100%, focused or not, with a thin rim and no glow.
+- **Rows that scroll under the frame.** In the grid the focus frame keeps one place and the rows scroll under it,
+  one row at a time, with the next row peeking at the bottom; rows that would be cut at the top are hidden. On the
+  last row the frame moves instead.
 - **Blurred grid backdrop.** Press Down from the dock and the photo fades into a heavy blur of itself (shrunk to
   64x36, box-blurred, stretched back), so the app grid reads on soft gradients of the photo's own colours. Back in
   the dock, the photo returns. Computed once per photo when it is decoded: no live blur, cheap on a 1 GB TV.
-- **Dock / grid switch.** Rows below the dock stay hidden until you press Down; the scroll, the tiles' change of
-  look and the focus all run on one 420 ms ease-out.
+- **Dock / grid switch.** Rows below the dock stay hidden until you press Down; the scroll and the fades all run on
+  one 420 ms ease-out.
 - **Top bar pills.** A headphones pill that turns green while your Bluetooth headphones are connected (uses the
   repo's `addons/bluetooth-connect`), a VPN button that turns green while the VPN is up, the inputs menu and
   settings.
 - **Clock.** A second time zone under the date (`zone_clocks`), photo captions under the top bar.
 - **Font.** [Inter](https://rsms.me/inter/) 4.1 (SIL Open Font License), four static weights subset to Latin.
+
+### v2 (8 December 2026)
+
+White logos on every tile instead of the colour banners, colour shown through the moving focus frame, tiles at
+100% with no glow, the grid scrolling under a fixed focus frame, even spacing between the dock and the grid, and
+unfocused names at 60% opacity. v1 is tagged `v1`.
 
 ## Install
 
@@ -43,7 +56,8 @@ Then edit `launcher/app/src/main/res/values/config.xml` for your TV (every key a
 starting with "Local"):
 
 - `zone_clocks`: the second clock, e.g. `Europe/Paris=Paris`, or empty for none.
-- `wire_logos` and the dock apps: which white logo goes on which package.
+- `wire_logos` and the dock apps: which bundled white logo goes on which package. `wireframe_all` false keeps
+  the white logos to the dock and the colour tiles in the grid.
 - `headphones_app` / `headphones_match`: the headphones pill (`AirPods` matches any device whose name contains it).
 - `vpn_app`, `vpn_app_logo`: the VPN button. The logo drawn is NordVPN's; set `vpn_app_logo` to false for another VPN.
 - `app_keys`: one Sony remote button mapped to the VPN app. Remove it if you don't want that.
@@ -71,13 +85,16 @@ Add your photos to `theme/wallpapers/` (1920x1080 JPEGs), with one line per phot
 - This is a personal restyle, not part of cleanyourtv itself: the launcher patch is a heavy change, which the
   cleanyourtv rules keep in a separate repository. Tested on one Sony BRAVIA with Google TV.
 - The patch was made against one commit; on a newer cleanyourtv it may need small fixes by hand.
-- The white dock logos are the trademarks of their owners, shown only to label the apps.
-- The APK with this patch is about 700 KB, over cleanyourtv's 576 KB size gate for upstream changes; that gate
+- The white logos are the trademarks of their owners, shown only to label the apps. `tools/make_wire.py` shows
+  how they were made from the banners and the official logos.
+- The APK with this patch is about 740 KB, over cleanyourtv's 576 KB size gate for upstream changes; that gate
   does not matter for a personal build.
 
 ## Credits
 
 - Launcher: [cleanyourtv](https://github.com/Gathin23/cleanyourtv) by Gathin, MIT. This patch is MIT as well.
 - Font: Inter by Rasmus Andersson, SIL OFL 1.1 (`fonts/Inter-OFL.txt`).
+- Logos: drawn from the apps' own banners, with the official vector logos from Wikimedia Commons (Canal+, Prime
+  Video, Disney+, HBO Max, Play Store, Twitch, TED, NordVPN).
 - Wallpapers: see `theme/CREDITS.md` (public domain and CC0, from Wikimedia Commons and rawpixel). The whale
   shark in the screenshots is `129.jpg`.

@@ -8,6 +8,8 @@ background as soon as you browse the app grid.
 |---|---|---|
 | ![Home](screenshots/1-home.png) | ![Inputs menu](screenshots/2-inputs.png) | ![App grid](screenshots/3-grid.png) |
 
+![Moving between tiles](screenshots/demo.gif)
+
 The point is to use **your own photos**: the theme ships with five public-domain pictures to get you started.
 
 ## What it changes

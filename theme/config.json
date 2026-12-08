@@ -1,0 +1,16 @@
+{
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 10,
+  "wallpaper_order": "shuffle",
+  "wallpaper_dim": 35,
+  "show_network_pill": false,
+  "home_idle_clock_minutes": 5,
+  "clock_wallpaper": true,
+  "clock_wallpaper_dim": 50,
+  "wallpaper_true_color": true,
+  "wallpaper_captions": true,
+  "rows_below_dock": 0,
+  "top_bar_apps": [
+    "com.gathin.btconnect"
+  ]
+}

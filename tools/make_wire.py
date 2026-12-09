@@ -1,6 +1,6 @@
 # White logos for the grid tiles (wireframe_all), drawn by hand rules from each app's own banner so the logo
 # sits where the banner has it. Banners were dumped from the TV at 640x360 (banners/), vector logos in dl/.
-# Kept here as an example of how the bundled wire_*.png were made: it covers more apps than the patch ships, and
+# Kept here as an example of how the bundled wire_*.png were made: it
 # needs your own banner dumps and logo downloads (sources are named next to each rule). Needs numpy, Pillow and
 # rsvg-convert. Apps without a bundled logo get their banner's own logo in white, made on the TV.
 # usage: python3 make_wire.py <out dir>

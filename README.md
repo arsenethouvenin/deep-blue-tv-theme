@@ -10,14 +10,15 @@ background as soon as you browse the app grid.
 
 ![Moving between tiles](screenshots/demo.gif)
 
-The point is to use **your own photos**: the theme ships with five public-domain pictures to get you started.
+The point is to use **your own photos**: the theme ships with six public-domain pictures to get you started.
 
 ## What it changes
 
 - **White logos on glass, everywhere.** Every tile, in the dock and in the grid, is frosted glass with the app's
-  logo in white, at the very place its banner draws it. Ten logos are bundled (YouTube, Netflix, Canal+, Prime
-  Video, Disney+, HBO Max, Play Store, Twitch, TED, NordVPN); any other app gets its banner's own logo and text
-  in white, made on the TV.
+  logo in white, at the very place its banner draws it. Twenty-four logos are bundled: YouTube, Netflix, Canal+,
+  Prime Video, Disney+, HBO Max, Play Store, Twitch, TED, NordVPN, MLB, Hami Video, LINE TV, Analiti, BrowseHere,
+  Capacity Stats, Sony's Media Player, Timers, Notifications and Eco Dashboard, and cleanyourtv's Photos, Game Day,
+  Weather and World Clock add-ons. Any other app gets its banner's own logo and text in white, made on the TV.
 - **Colour through the focus frame.** The focus frame works like a mask: the app's colour banner shows only inside
   it, and as the frame slides from tile to tile it wipes the colour along with it. The focused tile's name turns
   bold, and stays put.
@@ -41,6 +42,8 @@ The point is to use **your own photos**: the theme ships with five public-domain
 White logos on every tile instead of the colour banners, colour shown through the moving focus frame, tiles at
 100% with no glow, the grid scrolling under a fixed focus frame, even spacing between the dock and the grid, and
 unfocused names at 60% opacity. v1 is tagged `v1`.
+
+v2.1 (9 December 2026) bundles 14 more white logos, 24 in all, and swaps in six new public-domain wallpapers.
 
 ## Install
 
@@ -89,7 +92,7 @@ Add your photos to `theme/wallpapers/` (1920x1080 JPEGs), with one line per phot
 - The patch was made against one commit; on a newer cleanyourtv it may need small fixes by hand.
 - The white logos are the trademarks of their owners, shown only to label the apps. `tools/make_wire.py` shows
   how they were made from the banners and the official logos.
-- The APK with this patch is about 740 KB, over cleanyourtv's 576 KB size gate for upstream changes; that gate
+- The APK with this patch is about 820 KB, over cleanyourtv's 576 KB size gate for upstream changes; that gate
   does not matter for a personal build.
 
 ## Credits
@@ -97,6 +100,6 @@ Add your photos to `theme/wallpapers/` (1920x1080 JPEGs), with one line per phot
 - Launcher: [cleanyourtv](https://github.com/Gathin23/cleanyourtv) by Gathin, MIT. This patch is MIT as well.
 - Font: Inter by Rasmus Andersson, SIL OFL 1.1 (`fonts/Inter-OFL.txt`).
 - Logos: drawn from the apps' own banners, with the official vector logos from Wikimedia Commons (Canal+, Prime
-  Video, Disney+, HBO Max, Play Store, Twitch, TED, NordVPN).
-- Wallpapers: see `theme/CREDITS.md` (public domain and CC0, from Wikimedia Commons and rawpixel). The whale
-  shark in the screenshots is `129.jpg`.
+  Video, Disney+, HBO Max, Play Store, Twitch, TED, NordVPN) and from the Hami Video and LINE TV websites.
+- Wallpapers: see `theme/CREDITS.md` (public domain and CC0, from Wikimedia Commons and rawpixel). The screenshots show
+  `036.jpg` (humpback whales) and `019.jpg` (manta rays), the demo `129.jpg` (whale shark).
